@@ -423,7 +423,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-19T23:47:20Z",
-                "open_issues": 116,
+                "open_issues": 117,
                 "owner": "FamilySearch",
                 "repo": "GEDCOM",
                 "stars": 289,
@@ -995,8 +995,8 @@
                 "id": 135029589,
                 "language": "TypeScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T23:16:46Z",
-                "open_issues": 14,
+                "last_commit": "2026-11-27T18:56:21Z",
+                "open_issues": 13,
                 "owner": "PeWu",
                 "repo": "topola",
                 "stars": 123,
@@ -1019,7 +1019,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T18:20:17.041Z",
+    "last_updated": "2026-11-28T17:03:32.872Z",
     "original_repository_info": {
       "archived": false,
       "description": "GEDCOM utilities that will ease the pain",
