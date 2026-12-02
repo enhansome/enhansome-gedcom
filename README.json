@@ -45,7 +45,7 @@
                 "id": 14041463,
                 "language": "Python",
                 "license": "MPL-2.0",
-                "last_commit": "2026-11-01T13:12:34Z",
+                "last_commit": "2026-12-01T18:38:01Z",
                 "open_issues": 1,
                 "owner": "vmiklos",
                 "repo": "ged2dot",
@@ -969,11 +969,11 @@
                 "id": 167267743,
                 "language": "TypeScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T21:55:19Z",
-                "open_issues": 44,
+                "last_commit": "2026-12-01T06:01:59Z",
+                "open_issues": 45,
                 "owner": "PeWu",
                 "repo": "topola-viewer",
-                "stars": 355,
+                "stars": 356,
                 "topics": [
                   "family-tree",
                   "gedcom",
@@ -1019,7 +1019,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T21:34:11.497Z",
+    "last_updated": "2026-12-02T05:59:19.054Z",
     "original_repository_info": {
       "archived": false,
       "description": "GEDCOM utilities that will ease the pain",
