@@ -365,7 +365,7 @@
                 "id": 138611264,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-24T15:59:27Z",
+                "last_commit": "2026-12-02T14:38:07Z",
                 "open_issues": 63,
                 "owner": "elliotchance",
                 "repo": "gedcom",
@@ -422,8 +422,8 @@
                 "id": 362274054,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-19T23:47:20Z",
-                "open_issues": 117,
+                "last_commit": "2026-12-02T22:21:30Z",
+                "open_issues": 115,
                 "owner": "FamilySearch",
                 "repo": "GEDCOM",
                 "stars": 289,
@@ -1019,7 +1019,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T05:59:19.054Z",
+    "last_updated": "2026-12-03T10:28:31.712Z",
     "original_repository_info": {
       "archived": false,
       "description": "GEDCOM utilities that will ease the pain",
